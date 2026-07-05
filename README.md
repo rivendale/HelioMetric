@@ -1,6 +1,10 @@
 # HelioMetric
 Helio-Metric is an open-source framework that correlates heliospheric data (NOAA Solar Cycle feeds) with local temporal variables (Calendar cycles). It uses node-based graphs to visualize how external high-energy events (Solar Maximums) interact with static internal datasets (User Profiles).
 
+> Retired reference project. The old Render deployment is intentionally closed;
+> `render.yaml` was removed on 2026-07-05 after `heliometric.onrender.com`
+> returned Render `no-server`. Run locally only.
+
 ## HelioMetric Instrument Panel
 
 A Next.js 14 scientific dashboard correlating Chinese Zodiac temporal cycles with NOAA Space Weather data (2026 Fire Horse interference analysis).
